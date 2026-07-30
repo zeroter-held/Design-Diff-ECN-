@@ -1,0 +1,55 @@
+{
+	"name": "design-diff-ecn",
+	"uuid": "0f10acb6fc6041a9bf190dae0a819625",
+	"displayName": "Design Diff — 原理图差异与 ECN",
+	"description": "对比当前原理图与本地基线，识别元件、属性和网络变更并生成 ECN 报告。",
+	"version": "1.0.11",
+	"publisher": "Design Diff",
+	"engines": {
+		"eda": "^3.0.0"
+	},
+	"license": "Apache-2.0",
+	"repository": {
+		"type": "github",
+		"url": "https://github.com/zeroter-held/Design-Diff-ECN-"
+	},
+	"categories": "Schematic",
+	"keywords": [
+		"ECN",
+		"Design Diff",
+		"Schematic",
+		"原理图",
+		"版本差异"
+	],
+	"images": {
+		"logo": "./images/design-diff-logo.png"
+	},
+	"activationEvents": {},
+	"entry": "./dist/index",
+	"dependentExtensions": {},
+	"headerMenus": {
+		"sch": [
+			{
+				"id": "designDiffMenu",
+				"title": "Design Diff",
+				"menuItems": [
+					{
+						"id": "exportSchematicBaseline",
+						"title": "导出原理图基线...",
+						"registerFn": "exportSchematicBaseline"
+					},
+					{
+						"id": "compareSchematicBaseline",
+						"title": "比较基线并生成 ECN...",
+						"registerFn": "compareSchematicBaseline"
+					},
+					{
+						"id": "aboutDesignDiff",
+						"title": "关于 Design Diff",
+						"registerFn": "aboutDesignDiff"
+					}
+				]
+			}
+		]
+	}
+}
